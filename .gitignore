@@ -1,0 +1,20 @@
+# Môi trường & Thư viện
+.venv/
+env/
+node_modules/
+
+# Logs & Cache
+*.log
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Secret & API Keys (Tuyệt đối không đẩy lên Git)
+.env
+*.pem
+*.key
+secret*.json
